@@ -6,6 +6,10 @@ En nytta är en effekt som uppfattas som värdefull av en eller flera intressent
 
 Att en effekt identifieras som en nytta innebär inte att dess storlek eller värde i pengar redan har bedömts. Nyttoanalysen beskriver dessutom förväntade nyttor. En identifierad eller värderad nytta är inte automatiskt en realiserad nytta.
 
+En nytta kan uppstå när en förändring bidrar till att tillgodose ett behov. Kunskap om vilka behov som finns, vem som har dem och hur väl de tillgodoses idag är därför ett värdefullt underlag för nyttoanalysen.
+
+Arbetet med nyttoanalysen kan också ge dig en fördjupad förståelse av behoven. När du undersöker vilka som skulle få nytta av en förändring och hur stor nyttan skulle kunna bli kan du exempelvis upptäcka att ett problem är vanligare, mindre omfattande eller berör andra grupper än du först trodde.
+
 ## Nyttan bygger på skillnaden mellan alternativen och ett perspektiv
 
 En nytta i analysen ska uppstå genom skillnaden mellan Alternativ A och Alternativ B. En önskad utveckling är därför inte i sig en nytta av förändringen. Förbättringen behöver kunna kopplas till en faktisk skillnad mellan alternativen. En positiv utveckling som förväntas ske på samma sätt i båda alternativen är inte en nytta av den förändring som analyseras.

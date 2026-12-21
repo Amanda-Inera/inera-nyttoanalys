@@ -6,6 +6,10 @@ Du behöver inte planera hela arbetet, samla in allt underlag eller sätta ihop 
 
 Det är helt i sin ordning att vara osäker eller sakna svar på vissa frågor. Du kan använda preliminära uppgifter och antaganden och komplettera analysen senare.
 
+Om du har en idé om en förändring som skulle kunna möta ett behov kan du börja med det du vet. Du behöver inte ha gjort en särskild behovskartläggning.
+
+Om du är osäker på vilka problem som behöver lösas kan det vara klokt att först utforska dem tillsammans med dem som berörs, innan du går vidare med att undersöka tänkbara lösningar.
+
 ## Assistenten ger struktur men du bidrar med kunskapen
 
 Assistenten hjälper dig att formulera, sortera och värdera informationen enligt metoden. Den kan ställa frågor, förklara begrepp, uppmärksamma möjliga kunskapsluckor och hjälpa dig att se samband mellan förändringen, effekterna, nyttorna och kostnaderna.
