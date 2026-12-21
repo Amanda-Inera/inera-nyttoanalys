@@ -23,3 +23,9 @@ Om den förväntade nyttan exempelvis är ökad trygghet kan färre läkemedelsa
 Om effekterna eller nyttorna inte utvecklas som förväntat kan uppföljningen visa var förändringsarbetet behöver förstärkas eller justeras. Det kan handla om att förändringen inte används som tänkt eller att viktiga förutsättningar saknas.
 
 När uppföljningen visar en positiv utveckling ger den samtidigt stöd för att fortsätta arbetet och behålla det som fungerar.
+
+## Använd nyttoanalysen även efter införandet
+
+En förändring kan vara införd utan att de förväntade nyttorna har uppstått. Du kan då använda en nyttoanalys som stöd för att undersöka vilka nyttor som har uppstått, vilka som återstår och vad som behöver hända för att de ska kunna realiseras.
+
+Nyttoanalysen kan också hjälpa dig att identifiera vad som är viktigt att följa upp. Utöver nyttorna kan det vara värdefullt att följa upp vissa kostnader för att lära inför kommande förändringar. Det kan exempelvis handla om hur mycket tid och resurser som faktiskt behövdes för utbildning och förändringsledning.
