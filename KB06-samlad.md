@@ -113,6 +113,10 @@ Du behöver inte planera hela arbetet, samla in allt underlag eller sätta ihop 
 
 Det är helt i sin ordning att vara osäker eller sakna svar på vissa frågor. Du kan använda preliminära uppgifter och antaganden och komplettera analysen senare.
 
+Om du har en idé om en förändring som skulle kunna möta ett behov kan du börja med det du vet. Du behöver inte ha gjort en särskild behovskartläggning.
+
+Om du är osäker på vilka problem som behöver lösas kan det vara klokt att först utforska dem tillsammans med dem som berörs, innan du går vidare med att undersöka tänkbara lösningar.
+
 ## Assistenten ger struktur men du bidrar med kunskapen
 
 Assistenten hjälper dig att formulera, sortera och värdera informationen enligt metoden. Den kan ställa frågor, förklara begrepp, uppmärksamma möjliga kunskapsluckor och hjälpa dig att se samband mellan förändringen, effekterna, nyttorna och kostnaderna.
@@ -1178,6 +1182,10 @@ Dela däremot inte upp samma värde enbart för att det kan uttryckas på flera 
 En nytta är en effekt som uppfattas som värdefull av en eller flera intressenter. Det kan exempelvis vara organisationen, medarbetare, invånare, patienter, brukare, närstående eller samhället.
 
 Att en effekt identifieras som en nytta innebär inte att dess storlek eller värde i pengar redan har bedömts. Nyttoanalysen beskriver dessutom förväntade nyttor. En identifierad eller värderad nytta är inte automatiskt en realiserad nytta.
+
+En nytta kan uppstå när en förändring bidrar till att tillgodose ett behov. Kunskap om vilka behov som finns, vem som har dem och hur väl de tillgodoses idag är därför ett värdefullt underlag för nyttoanalysen.
+
+Arbetet med nyttoanalysen kan också ge dig en fördjupad förståelse av behoven. När du undersöker vilka som skulle få nytta av en förändring och hur stor nyttan skulle kunna bli kan du exempelvis upptäcka att ett problem är vanligare, mindre omfattande eller berör andra grupper än du först trodde.
 
 ## Nyttan bygger på skillnaden mellan alternativen och ett perspektiv
 
