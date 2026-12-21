@@ -465,7 +465,7 @@ Ramarna anger för vem, var och över vilken tid nyttoanalysen görs. De består
 
 - **perspektiv** – vems nyttor och kostnader som ingår
 - **geografiskt område** – vilket område på kartan analysens resultat avser
-- **tidshorisont** – hur långt fram i tiden analysen sträcker sig
+- **tidshorisont** – vilken tidsperiod analysen omfattar
 
 Ange alltid perspektiv och tidshorisont. Beakta alltid vilket geografiskt område analysen gäller och precisera det i den mån det hjälper läsaren att förstå vad analysen omfattar och hur resultatet ska tolkas.
 
@@ -599,13 +599,13 @@ Du kan gå vidare med analysen även om du väljer att inte precisera området. 
 
 Välj någon av metodens tre tidshorisonter: **6 år**, **15 år** eller **25 år**. Andra tidsperioder används inte i denna metod.
 
-Tidshorisonten anger hur långt fram i tiden du ska bedöma analysens nyttor och kostnader. Välj inte period enbart utifrån hur länge en lösning, teknik eller infrastruktur förväntas finnas kvar. En lång teknisk livslängd innebär inte automatiskt att analysen behöver omfatta 25 år.
+Tidshorisonten anger under vilken period du ska bedöma förändringens nyttor och kostnader. Välj inte period enbart utifrån hur länge en lösning, teknik eller infrastruktur förväntas finnas kvar. En lång teknisk livslängd innebär inte automatiskt att analysen behöver omfatta 25 år.
 
 Tidshorisonten gäller hela analysen även om nyttor och kostnader inte ska värderas i pengar.
 
 ## Välj en period som visar läget när nyttor och kostnader har stabiliserats
 
-Välj en tidshorisont som omfattar både införandet och ett representativt läge efter att kostnaderna och nyttorna har stabiliserats. Väg samman när förändringen är fullt genomförd, när större engångskostnader är genomförda, när återkommande kostnader har stabiliserats och när nyttorna har nått en stabil årlig nivå.
+Om du analyserar förändringen som helhet, välj en tidshorisont som omfattar både införandet och ett representativt läge efter att kostnaderna och nyttorna har stabiliserats. Väg samman när förändringen är fullt genomförd, när större engångskostnader är genomförda, när återkommande kostnader har stabiliserats och när nyttorna har nått en stabil årlig nivå.
 
 Kontrollera också att perioden visar ett representativt läge för väsentliga kostnader för drift och förvaltning.
 
@@ -616,6 +616,16 @@ Kontrollera också att perioden visar ett representativt läge för väsentliga 
 Tjugofem år är ofta relevant vid strukturella förändringar eller hälso- och samhällseffekter som uppstår långt fram i tiden. Det avgörande är hur lång tid analysen behöver omfatta för att visa vart resultatet är på väg.
 
 Du kan ändra tidshorisonten om analysen utvecklas eller om du senare väljer en annan Excelmall. Kontrollera då om tidigare bedömningar behöver justeras.
+
+## Välj startår utifrån vad du vill undersöka
+
+Du kan göra en nyttoanalys även när förändringen redan är införd eller när införandet pågår. Utgå från analysens syfte och jämförelsealternativ när du väljer vilken period analysen ska omfatta.
+
+Om du vill följa upp och lära av en genomförd förändring kan det vara relevant att inkludera både historiska nyttor och kostnader. Använd faktiska utfall när sådana finns.
+
+Du kan också kombinera historiska utfall med uppskattningar av framtida nyttor och kostnader. Om du exempelvis har fyra års utfall kan du uppskatta hur nyttorna och kostnaderna utvecklas under de återstående två åren av en sexårsperiod. Beskriv vilka år som bygger på utfall och vilka som bygger på antaganden.
+
+Om du vill undersöka om det är motiverat att fortsätta använda en lösning eller att genomföra ytterligare insatser, exempelvis utbildning eller förändringsledning, fokusera på de nyttor och kostnader som skiljer alternativen åt framöver. Redan nedlagda kostnader som är desamma i båda alternativen påverkar inte skillnaden mellan dem.
 
 ---
 
@@ -1318,6 +1328,8 @@ För in varje identifierad nytta och kostnad som inte värderas i pengar i **Ej 
 5. Uppdatera och kontrollera resultatet i **Resultat**.
 6. Använd vid behov **Lägst** och **Högst** för särskilt osäkra värden.
 
+Du kan också använda fliken **Planera uppföljning** för att planera hur du ska följa upp användningen av den nya lösningen eller det förändrade arbetssättet, nyttorna och kostnaderna. Där kan du ange indikatorer, källor och kommentarer. Det är frivilligt att fylla i fliken.
+
 Använd Excelguiden för respektive del och beräkningsbiblioteket för relevanta beräkningsmönster.
 
 ## Använd dagens prisnivå genom hela tidshorisonten
@@ -1856,6 +1868,14 @@ Utgå från när nyttan eller kostnaden faktiskt börjar, inte automatiskt från
 
 Lägg nyttor eller kostnader som fortsätter efter införandet i separata beräkningsblock om de följer en annan utveckling över tid.
 
+## Beräkna ett delresultat inom den valda tidshorisonten
+
+Du kan använda raden **Faktor** för att undersöka resultatet för en kortare period än den som Excelmallen omfattar.
+
+Om du exempelvis vill undersöka utfallet under de första fyra åren i sexårsmallen, sätt faktorn till `0` för samtliga nyttor och kostnader under år 5 och 6. Uppdatera sedan resultatet.
+
+Mallens rubriker visar fortfarande sex år. Ange därför tydligt att resultatet avser de första fyra åren när du redovisar det.
+
 ---
 
 <!-- Artikel 44 av 72 | Källa: 5. Värdering/Beräkningsmönster i Excel - personaltid.md -->
@@ -2304,6 +2324,12 @@ Om den förväntade nyttan exempelvis är ökad trygghet kan färre läkemedelsa
 Om effekterna eller nyttorna inte utvecklas som förväntat kan uppföljningen visa var förändringsarbetet behöver förstärkas eller justeras. Det kan handla om att förändringen inte används som tänkt eller att viktiga förutsättningar saknas.
 
 När uppföljningen visar en positiv utveckling ger den samtidigt stöd för att fortsätta arbetet och behålla det som fungerar.
+
+## Använd nyttoanalysen även efter införandet
+
+En förändring kan vara införd utan att de förväntade nyttorna har uppstått. Du kan då använda en nyttoanalys som stöd för att undersöka vilka nyttor som har uppstått, vilka som återstår och vad som behöver hända för att de ska kunna realiseras.
+
+Nyttoanalysen kan också hjälpa dig att identifiera vad som är viktigt att följa upp. Utöver nyttorna kan det vara värdefullt att följa upp vissa kostnader för att lära inför kommande förändringar. Det kan exempelvis handla om hur mycket tid och resurser som faktiskt behövdes för utbildning och förändringsledning.
 
 ---
 
