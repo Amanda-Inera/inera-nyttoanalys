@@ -197,7 +197,7 @@ I **steg 1** beskriver du varför nyttoanalysen görs och vad resultatet kan anv
 
 I **steg 2** beskriver du Alternativ A och Alternativ B. Jämförelsen gör det möjligt att se vad som faktiskt skiljer alternativen åt och vilka skillnader som kan leda till nyttor och kostnader.
 
-I **steg 3** väljer du vilka perspektiv som ska ingå och dokumenterar analysens geografiska räckvidd och tidshorisont.
+I **steg 3** väljer du vilka perspektiv som ska ingå och vilken tidshorisont analysen ska ha. Du tar också ställning till vilken betydelse det geografiska området har för analysen.
 
 ## Steg 4 identifierar nyttor och kostnader
 
@@ -455,15 +455,15 @@ Beskriv tekniska förhållanden och funktioner. Lägg inte in arbetssätt, värd
 
 # 3. Ramarna avgränsar analysen
 
-## Ange perspektiv, geografisk räckvidd och tidshorisont
+## Avgränsa analysen i tre avseenden
 
 Ramarna anger för vem, var och över vilken tid nyttoanalysen görs. De består av:
 
 - **perspektiv** – vems nyttor och kostnader som ingår
-- **geografisk räckvidd** – vilket område på kartan analysens resultat avser
+- **geografiskt område** – vilket område på kartan analysens resultat avser
 - **tidshorisont** – hur långt fram i tiden analysen sträcker sig
 
-Ange alltid alla tre ramarna. Även ramar som verkar självklara påverkar vad analysen omfattar och hur resultatet ska tolkas.
+Ange alltid perspektiv och tidshorisont. Beakta alltid vilket geografiskt område analysen gäller och precisera det i den mån det hjälper läsaren att förstå vad analysen omfattar och hur resultatet ska tolkas.
 
 ## Ramarna styr vilka nyttor och kostnader som ingår
 
@@ -479,7 +479,7 @@ Om du ändrar ramarna kan du behöva se över tidigare delar av analysen. Tydlig
 
 ## Det finns inga färdiga kombinationer av ramar
 
-Det finns inga standardkombinationer av perspektiv, geografisk räckvidd och tidshorisont. Utgå från analysens syfte, jämförelsen mellan Alternativ A och Alternativ B och den omfattning som resultatet ska representera.
+Det finns inga standardkombinationer av perspektiv, geografiskt område och tidshorisont. Utgå från analysens syfte, jämförelsen mellan Alternativ A och Alternativ B och den omfattning som resultatet ska representera.
 
 Anta exempelvis inte att en lokal förändring automatiskt ska analyseras ur organisationens perspektiv med sex års tidshorisont. Kontrollera att de tre ramarna fungerar tillsammans och att ingen viktig nytta, kostnad eller del av förändringens utveckling faller utanför.
 
@@ -550,30 +550,40 @@ Använd inte samhällsperspektivet som en allmän restkategori. Om en nytta elle
 
 <!-- Artikel 13 av 72 | Källa: 3. Ramar/3.2 Dokumentera geografisk räckvidd.md -->
 
-# 3.2 Dokumentera geografisk räckvidd
+# 3.2 Dokumentera geografiskt område
 
-## Dokumentera vilket område på kartan analysen omfattar
+## När har geografin betydelse för analysen?
 
-Geografisk räckvidd anger vilket område på kartan analysen omfattar. Det kan exempelvis vara:
+Det geografiska området anger var på kartan nyttor och kostnader bedöms uppstå. Perspektiven anger vems nyttor och kostnader som ingår.
+
+Fundera på om det spelar roll vilket område analysen omfattar. Det kan till exempel ha betydelse när du bedömer nyttor för invånare, förändringar i restid för hemtjänstens medarbetare eller hur mycket koldioxidutsläppen från resor inom ett län kan minska.
+
+## Beskriv området när det hjälper läsaren
+
+Analysen kan exempelvis omfatta:
 
 - hela Sverige
 - ett eller flera län
 - en eller flera kommuners geografiska områden
 - en avgränsad del av en kommun eller ett län
 
-Använd områdets konkreta namn när det finns ett sådant. Skriv exempelvis Skåne län, Falköpings kommun eller hela Sverige.
+Ange gärna områdets namn, exempelvis Skåne län eller Falköpings kommun. Om du vill undvika att namnge området kan du använda en anonym beskrivning, exempelvis ”en medelstor region i Sverige”.
 
 ## Utgå från perspektiven när området redan är tydligt
 
-Den geografiska räckvidden är ofta given genom de perspektiv och organisationer som redan har angetts. Dokumentera då området för tydlighetens skull i stället för att göra ett nytt val.
+Det framgår ofta av de perspektiv och organisationer som redan har angetts vilket geografiskt område analysen gäller. Då kan du dokumentera området direkt utifrån de uppgifter du redan har.
 
-Om analysen exempelvis omfattar samtliga svenska regioner är den geografiska räckvidden normalt hela Sverige. Om perspektivet är en viss kommun och förändringen genomförs lokalt är räckvidden normalt kommunens geografiska område.
+Om analysen exempelvis omfattar samtliga svenska regioner är det geografiska området normalt hela Sverige. Om perspektivet är en viss kommun och förändringen genomförs lokalt omfattar analysen normalt kommunens geografiska område.
 
 ## Pröva området särskilt när omfattningen inte är självklar
 
-Ta särskild ställning till den geografiska räckvidden när perspektiven inte entydigt visar vilket område analysen gäller. En nationell organisation kan exempelvis genomföra en förändring i ett enda län, och en kommunal förändring kan få konsekvenser utanför kommunens gränser.
+Ta särskild ställning till vilket geografiskt område analysen gäller när det inte framgår av perspektiven. En nationell organisation kan exempelvis genomföra en förändring i ett enda län, och en kommunal förändring kan få konsekvenser utanför kommunens gränser.
 
-Geografisk räckvidd anger var på kartan nyttor och kostnader bedöms uppstå. Perspektiven anger för vem de ska tas med. Dokumentera därför geografin separat även när du kan härleda den från perspektiven.
+## När du inte preciserar något geografiskt område
+
+Vid en intern förändring kan det räcka att beskriva vilken verksamhet som berörs. Om analysen gäller en ny rutin för tidrapportering på en ekonomiavdelning kan läsaren förstå avgränsningen utan att veta var avdelningen ligger.
+
+Du kan gå vidare med analysen även om du väljer att inte precisera området. I rapporten kan du skriva ”Inget geografiskt område har preciserats.”
 
 ---
 
@@ -1310,7 +1320,7 @@ Ange **Källa** för viktiga inmatade värden och antaganden. Använd lokala upp
 
 Kontrollera resultatet efter att arbetsboken har uppdaterats. Ett negativt, positivt eller oväntat resultat är inte i sig ett tecken på att kalkylen är fel.
 
-Undersök beräkningarna om du vill förstå resultatet närmare eller om något konkret tyder på fel. Kontrollera exempelvis enhet, tidsperiod, antal, procentformat, geografisk omfattning, **Faktor**, formler och dubbelräkning. Beskriv resultatet sakligt utan att kalla det bra, dåligt, högt, lågt, rimligt eller orimligt.
+Undersök beräkningarna om du vill förstå resultatet närmare eller om något konkret tyder på fel. Kontrollera exempelvis enhet, tidsperiod, antal, procentformat, geografiskt område, **Faktor**, formler och dubbelräkning. Beskriv resultatet sakligt utan att kalla det bra, dåligt, högt, lågt, rimligt eller orimligt.
 
 ---
 
@@ -1448,7 +1458,7 @@ Använd inte gränserna för att bedöma om resultatet är bra, dåligt eller no
 
 ## Kontrollera beräkningen när det finns skäl
 
-Gå tillbaka till beräkningsblocken om du vill förstå utfallet eller om något konkret tyder på fel. Kontrollera källor, enhet, period, antal, andel, geografisk avgränsning, vilka som berörs, raden **Faktor** och möjlig dubbelräkning. Skilj mellan osäkra underlag och felaktiga formler.
+Gå tillbaka till beräkningsblocken om du vill förstå utfallet eller om något konkret tyder på fel. Kontrollera källor, enhet, period, antal, andel, geografiskt område, vilka som berörs, raden **Faktor** och möjlig dubbelräkning. Skilj mellan osäkra underlag och felaktiga formler.
 
 Behåll resultatet och beskriv det neutralt när uppgifterna och beräkningarna stämmer. Avrunda förklarande text på en rimlig nivå men ändra inte mallens exakta värden.
 
@@ -1978,7 +1988,7 @@ Behåll exakta värden i formler och resultattabeller, men avrunda förklarande 
 
 ## Använd tydlig omfattning och enhet
 
-Utgå från den grupp, geografiska räckvidd, andel och tidsperiod som framgår av analysen eller underlaget. Skilj när det behövs mellan ett totalvärde och ett värde per berörd person, tillfälle eller verksamhet. Använd samma enhet genom hela beräkningen och räkna om värden som avser olika tidsperioder innan de kombineras.
+Utgå från den grupp, det geografiska område, den andel och den tidsperiod som framgår av analysen eller underlaget. Skilj när det behövs mellan ett totalvärde och ett värde per berörd person, tillfälle eller verksamhet. Använd samma enhet genom hela beräkningen och räkna om värden som avser olika tidsperioder innan de kombineras.
 
 Fråga när en uppgift saknas eller är så oklar att den kan påverka resultatet väsentligt. Kontrollera att samma nytta eller kostnad inte ingår flera gånger genom överlappande faktorer, delsummor eller beräkningar.
 
@@ -2144,7 +2154,7 @@ Reflektera över osäkerheten inom tre områden:
 
 - **Effekter och samband:** Vilken kunskap eller erfarenhet har använts som stöd för att förändringen leder till de identifierade effekterna, nyttorna och kostnaderna? Vad innebär underlagets omfattning och karaktär för osäkerheten?
 - **Data och antaganden:** Om nyttor och kostnader har värderats, hur tillförlitliga är de viktigaste uppgifterna och antagandena i värderingen?
-- **Avgränsningar:** Hur påverkas resultatet av valda perspektiv, geografisk räckvidd och tidshorisont samt av nyttor och kostnader som inte ingår eller inte har värderats?
+- **Avgränsningar:** Hur påverkas resultatet av valda perspektiv, geografiskt område och tidshorisont samt av nyttor och kostnader som inte ingår eller inte har värderats?
 
 Ge varje område utrymme för reflektion. Du behöver inte identifiera en särskild osäkerhet inom varje område.
 
@@ -2172,7 +2182,7 @@ Om du har gjort en poängbedömning eller en överslagsberäkning kan du i stäl
 
 ## Avgränsningar: synliggör vad resultatet inte visar
 
-Utgå från de perspektiv, den geografiska räckvidd och den tidshorisont som valdes för analysen. Beskriv om avgränsningarna påverkar vilka slutsatser som kan dras. En lång tidshorisont kan exempelvis öka osäkerheten om tekniken eller omvärlden förändras, medan en kort tidshorisont kan lämna senare nyttor och kostnader utanför.
+Utgå från de perspektiv och den tidshorisont du har valt. Ta också hänsyn till det geografiska området om det har betydelse för hur resultatet ska tolkas. Beskriv om avgränsningarna påverkar vilka slutsatser som kan dras. En lång tidshorisont kan exempelvis öka osäkerheten om tekniken eller omvärlden förändras, medan en kort tidshorisont kan lämna senare nyttor och kostnader utanför.
 
 Uppmärksamma särskilt om:
 
@@ -2358,7 +2368,7 @@ Resultatet är den lokalt ifyllda och sparade Excelmallen samt en kort sammanfat
 | **Organisation(er)** | Kommun |
 | **Verksamhetsområde** | Äldreomsorg |
 | **Förändring** | Övergång från fysisk nattillsyn till digital nattillsyn på distans via kamera i bostaden |
-| **Geografi** | Geografiskt omfattar analysen kommunen. |
+| **Geografiskt område** | Geografiskt omfattar analysen kommunen. |
 | **Värderingsstatus** | Värdering i pengar har inte genomförts i denna referensanalys. Kommuner kan använda Excelmallen för att genomföra egen värdering. |
 | **Framtagen** | 2023 |
 | **Version / Senast ändrad** | 3.0.0 (2026-01-13) |
@@ -2539,7 +2549,7 @@ Digital nattillsyn kan ge upphov till finansiella, omfördelnings-, kvalitets- o
 | **Organisation(er)** | Kommun |
 | **Verksamhetsområde** | Äldreomsorg |
 | **Förändring** | Övergång från fysiska besök till digitala besök med surfplatta för social samvaro, tillsyn, dusch, promenad och inköp |
-| **Geografi** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
+| **Geografiskt område** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
 | **Värderingsstatus** | Värdering i pengar har inte genomförts i denna referensanalys. Kommuner kan använda Excelmallen för att genomföra egen värdering. |
 | **Framtagen** | 2025 |
 | **Version / Senast ändrad** | 1.2 (2025-04-08) |
@@ -2775,7 +2785,7 @@ Digitala besök i hemtjänsten kan ge upphov till finansiella, omfördelnings-, 
 | **Organisation(er)** | Kommun |
 | **Verksamhetsområde** | Äldreomsorg |
 | **Förändring** | Övergång från fysiska inköp i butik med stöd av hemtjänstpersonal till digitala inköp med stöd av hemtjänstpersonal och hemleverans från butik |
-| **Geografi** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
+| **Geografiskt område** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
 | **Värderingsstatus** | Värdering i pengar har inte genomförts i denna referensanalys. Kommuner kan använda Excelmallen för att genomföra egen värdering. |
 | **Framtagen** | 2024 |
 | **Version / Senast ändrad** | 3.0.0 (2026-01-13) |
@@ -2961,7 +2971,7 @@ Denna analys gäller en övergång från fysiska inköp i butik med stöd av hem
 | --- | --- |
 | **Verksamhetsområde** | Äldreomsorg |
 | **Förändring** | Personal inom ordinärt boende använder digitala nycklar i stället för analoga nycklar för att öppna brukarens bostad |
-| **Geografi** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
+| **Geografiskt område** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
 | **Värderingsstatus** | Värdering i pengar har inte genomförts i denna referensanalys. Kommuner kan använda Excelmallen för att genomföra egen värdering. |
 | **Framtagen** | 2026 |
 | **Version / Senast ändrad** | Maj 2026 |
@@ -3860,9 +3870,9 @@ Följ den gemensamma guidens regler för status, guidningsordning, källor, peri
 | Faktorer som används i flera beräkningar / Timkostnader för personal | Timkostnad personal som arbetar med förändringsledning (kr) | Vitt (tomt) | Ta fram lokalt – annars använd en av Ineras kalkylfaktorer | Följ den gemensamma regeln för tomma timkostnadsfält. | — |
 | Faktorer som används i flera beräkningar / Timkostnader för personal | Timkostnad systemadministratör, offentlig sektor (kr) | Vitt (tomt) | Ta fram lokalt – annars använd en av Ineras kalkylfaktorer | Följ den gemensamma regeln för tomma timkostnadsfält. | — |
 | Faktorer som används i flera beräkningar / Drivmedel | Bensin; Etanol E85; Diesel; HVO100; El; Fordonsgas | Vitt (förifyllt) | Behåll normalt – ändra vid behov | Följ den gemensamma regeln för informationstabellen med drivmedelskostnader. | — |
-| 1. Minskade kostnader för drivmedel | Hur stor andel av era besök gör ni med bil? | Vitt (tomt) | Ta fram lokalt – inget ersättningsvärde | Bedöm ett lokalt, sammanvägt snitt för den verksamhet och geografiska omfattning som analysen gäller. Väg in skillnader mellan exempelvis tätort, landsbygd och hemtjänstgrupper. Fältet är procentformaterat. För exempelvis 50 procent anges `50 %`, inte `0,5`. | Om analysen gäller hela kommunen men underlaget kommer från en enskild grupp: be om ett kommunövergripande eller representativt sammanvägt värde. Kontrollera procentformatet och att bilresor inte också räknas i blocket för andra färdsätt. |
+| 1. Minskade kostnader för drivmedel | Hur stor andel av era besök gör ni med bil? | Vitt (tomt) | Ta fram lokalt – inget ersättningsvärde | Bedöm ett lokalt, sammanvägt snitt för den verksamhet och det geografiska område som analysen gäller. Väg in skillnader mellan exempelvis tätort, landsbygd och hemtjänstgrupper. Fältet är procentformaterat. För exempelvis 50 procent anges `50 %`, inte `0,5`. | Om analysen gäller hela kommunen men underlaget kommer från en enskild grupp: be om ett kommunövergripande eller representativt sammanvägt värde. Kontrollera procentformatet och att bilresor inte också räknas i blocket för andra färdsätt. |
 | 1. Minskade kostnader för drivmedel | Antal besök med bil som ni skulle kunna undvika per år | Grått | Förklara vid behov – ingen inmatning | Beräknas av mallen utifrån antal borttagna besök och hur stor andel av besöken som görs med bil. | — |
-| 1. Minskade kostnader för drivmedel | Hur många km kör ni per besök i snitt? | Vitt (tomt) | Ta fram lokalt – uppskatta försiktigt vid behov | Använd ett lokalt genomsnitt för den verksamhet och geografiska omfattning som analysen gäller. Om rutter gör bedömningen svår kan total körsträcka under en representativ period delas med antal besök under samma period. | Om underlaget bygger på ett ytterområde eller en enskild grupp: kontrollera att det är representativt för analysens omfattning. Räkna inte hela hemtjänstrutten som sträcka för varje besök. Kontrollera tur och retur, ruttlogik och eventuell dubbelräkning. |
+| 1. Minskade kostnader för drivmedel | Hur många km kör ni per besök i snitt? | Vitt (tomt) | Ta fram lokalt – uppskatta försiktigt vid behov | Använd ett lokalt genomsnitt för den verksamhet och det geografiska område som analysen gäller. Om rutter gör bedömningen svår kan total körsträcka under en representativ period delas med antal besök under samma period. | Om underlaget bygger på ett ytterområde eller en enskild grupp: kontrollera att det är representativt för analysens omfattning. Räkna inte hela hemtjänstrutten som sträcka för varje besök. Kontrollera tur och retur, ruttlogik och eventuell dubbelräkning. |
 | 1. Minskade kostnader för drivmedel | Antal mil som ni skulle kunna undvika per år | Grått | Förklara vid behov – ingen inmatning | Beräknas av mallen. | — |
 | 1. Minskade kostnader för drivmedel | Vilken typ av drivmedel använder ni? | Vitt (tomt) | Välj efter lokal situation i lista | Välj det drivmedel som bäst motsvarar de berörda resorna. Vid flera drivmedel eller osäkerhet: följ den gemensamma regeln och välj ett försiktigt representativt antagande som inte överskattar nyttan. | — |
 | 1. Minskade kostnader för drivmedel | Drivmedelskostnad per mil (kr); Årlig nytta (kr) | Grått | Förklara vid behov – ingen inmatning | Drivmedelskostnaden hämtas från valt drivmedel och nyttan beräknas av mallen. | — |
@@ -4468,7 +4478,7 @@ Om skillnaden påverkar analysens centrala nyttor, kostnader eller beräkningar 
 | **Organisation(er)** | Kommun |
 | **Verksamhetsområde** | Äldreomsorg |
 | **Förändring** | Brukare tar läkemedel med hjälp av läkemedelsautomat i stället för med hjälp av hemtjänstpersonal vid fysiskt hembesök |
-| **Geografi** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
+| **Geografiskt område** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
 | **Värderingsstatus** | Värdering i pengar har inte genomförts i denna referensanalys. Kommuner kan använda Excelmallen för att genomföra egen värdering. |
 | **Framtagen** | 2024 |
 | **Version / Senast ändrad** | 2026-02-24 |
@@ -4700,7 +4710,7 @@ Denna analys gäller införande av läkemedelsautomater i äldreomsorgen och jä
 | --- | --- |
 | **Verksamhetsområde** | Äldreomsorg |
 | **Förändring** | Brukare använder mobila trygghetslarm i stället för stationära trygghetslarm |
-| **Geografi** | Analysen är gjord för en exempelkommun i Sverige |
+| **Geografiskt område** | Analysen är gjord för en exempelkommun i Sverige |
 | **Värderingsstatus** | En Excelmall finns tillgänglig för kommuner som vill värdera utvalda nyttor och kostnader i pengar.  |
 | **Framtagen** | 2026-01-13 |
 | **Version / Senast ändrad** | 1.0 |
