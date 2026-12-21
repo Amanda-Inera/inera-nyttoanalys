@@ -6,7 +6,7 @@
 | --- | --- |
 | **Verksamhetsområde** | Äldreomsorg |
 | **Förändring** | Personal inom ordinärt boende använder digitala nycklar i stället för analoga nycklar för att öppna brukarens bostad |
-| **Geografi** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
+| **Geografiskt område** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
 | **Värderingsstatus** | Värdering i pengar har inte genomförts i denna referensanalys. Kommuner kan använda Excelmallen för att genomföra egen värdering. |
 | **Framtagen** | 2026 |
 | **Version / Senast ändrad** | Maj 2026 |

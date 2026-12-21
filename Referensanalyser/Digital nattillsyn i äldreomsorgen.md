@@ -7,7 +7,7 @@
 | **Organisation(er)** | Kommun |
 | **Verksamhetsområde** | Äldreomsorg |
 | **Förändring** | Övergång från fysisk nattillsyn till digital nattillsyn på distans via kamera i bostaden |
-| **Geografi** | Geografiskt omfattar analysen kommunen. |
+| **Geografiskt område** | Geografiskt omfattar analysen kommunen. |
 | **Värderingsstatus** | Värdering i pengar har inte genomförts i denna referensanalys. Kommuner kan använda Excelmallen för att genomföra egen värdering. |
 | **Framtagen** | 2023 |
 | **Version / Senast ändrad** | 3.0.0 (2026-01-13) |

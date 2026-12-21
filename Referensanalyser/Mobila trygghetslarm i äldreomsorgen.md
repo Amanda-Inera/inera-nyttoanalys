@@ -6,7 +6,7 @@
 | --- | --- |
 | **Verksamhetsområde** | Äldreomsorg |
 | **Förändring** | Brukare använder mobila trygghetslarm i stället för stationära trygghetslarm |
-| **Geografi** | Analysen är gjord för en exempelkommun i Sverige |
+| **Geografiskt område** | Analysen är gjord för en exempelkommun i Sverige |
 | **Värderingsstatus** | En Excelmall finns tillgänglig för kommuner som vill värdera utvalda nyttor och kostnader i pengar.  |
 | **Framtagen** | 2026-01-13 |
 | **Version / Senast ändrad** | 1.0 |

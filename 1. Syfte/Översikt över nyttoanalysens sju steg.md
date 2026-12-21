@@ -12,7 +12,7 @@ I **steg 1** beskriver du varför nyttoanalysen görs och vad resultatet kan anv
 
 I **steg 2** beskriver du Alternativ A och Alternativ B. Jämförelsen gör det möjligt att se vad som faktiskt skiljer alternativen åt och vilka skillnader som kan leda till nyttor och kostnader.
 
-I **steg 3** väljer du vilka perspektiv som ska ingå och dokumenterar analysens geografiska räckvidd och tidshorisont.
+I **steg 3** väljer du vilka perspektiv som ska ingå och vilken tidshorisont analysen ska ha. Du tar också ställning till vilken betydelse det geografiska området har för analysen.
 
 ## Steg 4 identifierar nyttor och kostnader
 

@@ -7,7 +7,7 @@
 | **Organisation(er)** | Kommun |
 | **Verksamhetsområde** | Äldreomsorg |
 | **Förändring** | Övergång från fysiska inköp i butik med stöd av hemtjänstpersonal till digitala inköp med stöd av hemtjänstpersonal och hemleverans från butik |
-| **Geografi** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
+| **Geografiskt område** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
 | **Värderingsstatus** | Värdering i pengar har inte genomförts i denna referensanalys. Kommuner kan använda Excelmallen för att genomföra egen värdering. |
 | **Framtagen** | 2024 |
 | **Version / Senast ändrad** | 3.0.0 (2026-01-13) |

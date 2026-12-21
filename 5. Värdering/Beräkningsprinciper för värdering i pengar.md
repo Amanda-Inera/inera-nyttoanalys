@@ -14,7 +14,7 @@ Behåll exakta värden i formler och resultattabeller, men avrunda förklarande 
 
 ## Använd tydlig omfattning och enhet
 
-Utgå från den grupp, geografiska räckvidd, andel och tidsperiod som framgår av analysen eller underlaget. Skilj när det behövs mellan ett totalvärde och ett värde per berörd person, tillfälle eller verksamhet. Använd samma enhet genom hela beräkningen och räkna om värden som avser olika tidsperioder innan de kombineras.
+Utgå från den grupp, det geografiska område, den andel och den tidsperiod som framgår av analysen eller underlaget. Skilj när det behövs mellan ett totalvärde och ett värde per berörd person, tillfälle eller verksamhet. Använd samma enhet genom hela beräkningen och räkna om värden som avser olika tidsperioder innan de kombineras.
 
 Fråga när en uppgift saknas eller är så oklar att den kan påverka resultatet väsentligt. Kontrollera att samma nytta eller kostnad inte ingår flera gånger genom överlappande faktorer, delsummor eller beräkningar.
 

@@ -7,7 +7,7 @@
 | **Organisation(er)** | Kommun |
 | **Verksamhetsområde** | Äldreomsorg |
 | **Förändring** | Övergång från fysiska besök till digitala besök med surfplatta för social samvaro, tillsyn, dusch, promenad och inköp |
-| **Geografi** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
+| **Geografiskt område** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
 | **Värderingsstatus** | Värdering i pengar har inte genomförts i denna referensanalys. Kommuner kan använda Excelmallen för att genomföra egen värdering. |
 | **Framtagen** | 2025 |
 | **Version / Senast ändrad** | 1.2 (2025-04-08) |

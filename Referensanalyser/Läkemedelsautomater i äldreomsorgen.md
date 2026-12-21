@@ -7,7 +7,7 @@
 | **Organisation(er)** | Kommun |
 | **Verksamhetsområde** | Äldreomsorg |
 | **Förändring** | Brukare tar läkemedel med hjälp av läkemedelsautomat i stället för med hjälp av hemtjänstpersonal vid fysiskt hembesök |
-| **Geografi** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
+| **Geografiskt område** | Geografiskt är analysen avgränsad till en fiktiv exempelkommun i Sverige. |
 | **Värderingsstatus** | Värdering i pengar har inte genomförts i denna referensanalys. Kommuner kan använda Excelmallen för att genomföra egen värdering. |
 | **Framtagen** | 2024 |
 | **Version / Senast ändrad** | 2026-02-24 |
